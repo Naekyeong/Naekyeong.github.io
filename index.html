@@ -185,7 +185,7 @@ body.bo .gg path.k{stroke:#f2f2ef}
 <dl class="meta ctm">
 <dt>Status</dt><dd><span class="dot"></span>Open to opportunities</dd>
 <dt>Based</dt><dd>Seoul, Korea · KST <span class="kst" data-kst></span></dd>
-<dt>Download</dt><dd><a class="dl" href="files/OhNaekyeong_Portfolio.pdf" target="_blank" rel="noopener" data-dlname="OhNaekyeong_Portfolio.pdf">Portfolio <span class="cap">PDF · 108 p</span> ↓</a><a class="dl" href="files/OhNaekyeong_CV.pdf" target="_blank" rel="noopener" data-dlname="OhNaekyeong_CV.pdf">CV <span class="cap">PDF · 2 p</span> ↓</a></dd>
+<dt>Download</dt><dd><a class="dl" href="files/OhNaekyeong_Portfolio.pdf?v=12211221" target="_blank" rel="noopener" data-dlname="OhNaekyeong_Portfolio.pdf">Portfolio <span class="cap">PDF · 106 p</span> ↓</a><a class="dl" href="files/OhNaekyeong_CV.pdf" target="_blank" rel="noopener" data-dlname="OhNaekyeong_CV.pdf">CV <span class="cap">PDF · 2 p</span> ↓</a></dd>
 <dt>Elsewhere</dt><dd><span class="soc-empty">Instagram <span class="cap">—</span></span><span class="soc-empty">LinkedIn <span class="cap">—</span></span></dd>
 </dl>
 </div></section>
@@ -962,7 +962,7 @@ show();
 /* book: loads book.js (LeafThrough + three.js) the first time the Book tab opens */
 {const W=document.querySelector('.bkw');if(W){
  const total=+W.dataset.total,B=W.querySelector('.bkb'),inp=W.querySelector('.bkp'),pv=W.querySelector('.bkprev'),nx=W.querySelector('.bknext'),lis=[...W.querySelectorAll('.bki li')];
- const pages=Array.from({length:total},(_,i)=>'img/book/p'+String(i+1).padStart(3,'0')+'.jpg?v=1221b');
+ const pages=Array.from({length:total},(_,i)=>'img/book/p'+String(i+1).padStart(3,'0')+'.jpg?v=12211221');
  let lt=null,loading=false;
  const fmt=v=>v.length>1?v[0]+1+'–'+(v[v.length-1]+1):String(v[0]+1);
  const mark=d=>{const first=d.visiblePages[0]+1,last=d.visiblePages[d.visiblePages.length-1]+1;inp.value=fmt(d.visiblePages);
@@ -981,7 +981,7 @@ show();
  document.addEventListener('keydown',e=>{if(location.hash!=='#book'||!lt||e.target===inp)return;if(e.key==='ArrowRight'){lt.next();e.preventDefault()}if(e.key==='ArrowLeft'){lt.prev();e.preventDefault()}});
  /* zoom: the visible pages at 2x, wheel/pinch or +/- to zoom, drag to pan, double-click to jump in/out */
  const ZV=W.querySelector('.bkzv');document.body.appendChild(ZV);const ZC=ZV.querySelector('.bkzc'),ZS=ZV.querySelector('.bkzs'),ZP=ZV.querySelector('.bkzp');
- const zsrc=n=>(n>=2&&n<=106?'img/bookz/p':'img/book/p')+String(n).padStart(3,'0')+'.jpg?v=1221b';
+ const zsrc=n=>(n>=2&&n<=106?'img/bookz/p':'img/book/p')+String(n).padStart(3,'0')+'.jpg?v=12211221';
  let z={s:1,x:0,y:0,f:1,cw:1588,ch:2246},drag=null;const pts=new Map();
  const zapply=()=>{ZS.style.transform=`translate(${z.x}px,${z.y}px) scale(${z.s})`;ZP.textContent=Math.round(z.s/z.f*100)+'%'};
  const zfit=()=>{const r=ZC.getBoundingClientRect();z.f=Math.min(r.width*.94/z.cw,r.height*.94/z.ch);z.s=z.f;z.x=(r.width-z.cw*z.s)/2;z.y=(r.height-z.ch*z.s)/2;zapply()};
